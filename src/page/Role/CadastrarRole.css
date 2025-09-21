@@ -1,0 +1,33 @@
+.role{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.formRole{
+display: flex;
+width: 800px;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background: #fff;
+padding: 0px 0px 20px 0px;
+box-shadow: 4px 4px 4px 4px rgb(0, 0, 0, 0.3);
+border-radius: 10px;
+gap: 10px;
+}
+
+.formRole div{
+display: flex;
+width: 90%;
+border-radius: 10px;
+}
+
+.role .formRole input{
+width: 90px;
+}
+
+.role .formRole .btnRole{
+display: flex;
+border-radius: 7px;
+background-color: #3FDA45;
+}

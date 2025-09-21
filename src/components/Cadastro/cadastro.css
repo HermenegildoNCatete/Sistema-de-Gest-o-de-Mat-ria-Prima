@@ -1,0 +1,72 @@
+.cadastroContainer {
+display: flex;
+height: 80vh;
+width: 100%;
+margin: auto;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+border-radius: 10px;
+overflow: hidden;
+background-color: #fff;
+}
+
+.cadastroLeft {
+background-color: #3dde44;
+color: white;
+flex: 1;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 30px;
+text-align: center;
+}
+
+.cadastroLeft img {
+width: 100px;
+margin-top: 20px;
+}
+
+.cadastroRight {
+flex: 2;
+padding: 40px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.formCadastro {
+display: flex;
+flex-direction: column;
+gap: 20px;
+width: 100%;
+max-width: 400px;
+}
+
+.input {
+width: 100%;
+}
+
+.btnCadastrar {
+background-color: #3dde44;
+border: none;
+color: white;
+padding: 12px;
+cursor: pointer;
+font-size: 16px;
+border-radius: 5px;
+}
+
+.btnCadastrar:hover {
+background-color: #34c03b;
+}
+
+.linkLogin {
+text-align: center;
+margin-top: 10px;
+}
+
+.mensagem.error {
+color: red;
+font-size: 14px;
+text-align: center;
+}

@@ -1,0 +1,34 @@
+.relatorioPagamento{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: #a2a9c7;
+  height: 100vh;
+  padding-top: 30px;
+}
+
+.relatorioPagamento label{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   align-items: start;
+   width: 400px;
+}
+
+.relatorioPagamento input{
+   width: 100%;
+   height: 40px;
+}
+.relatorioPagamento .tabela{
+   display: flex;
+   align-items: center;
+   flex-direction: column;
+   width: 100%;
+   margin-top: 20px;
+   overflow: auto;
+   overflow-y: auto;
+  margin-bottom: 20px;
+
+}

@@ -1,0 +1,74 @@
+.admMotorista{
+display: flex;
+width: 100%;
+height: 100hv;
+justify-content: center;
+flex-direction: column;
+background-color: white;
+padding-top: 20px;
+overflow-y: auto;
+}
+
+.admMotorista .contentMotorista{
+display: flex;
+width: 90%;
+height: 500px;
+align-items: start;
+flex-direction: column;
+border: 1px solid #ddd;
+background-color: #fdfdfd;
+position: relative;
+overflow: auto;
+padding-top: 70px;
+padding-bottom: 30px;
+
+}
+.admMotorista .contentMotorista .btMotorista{
+display: flex;
+position: absolute;
+top: 2px;
+left: 2px;
+justify-content: space-between;
+width: 98%;
+}
+.admMotorista .contentMotorista .conteudoMotorista{
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+align-items: start;
+margin-top: 10px;
+border: 1px solid #d8d8d8;
+background-color: #f6f6f6;
+padding: 20px;
+width: 98%;
+align-self: center;
+ }
+
+.admMotorista .contentMotorista .conteudoMotorista span{
+color: black;
+}
+
+.modalDeleteMotorista{
+display: flex;
+position: fixed;
+top: 0px;
+left: 0px;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+width: 100%;
+height: 100%;
+background-color: rgb(0, 0, 0, 0.3);
+z-index: 98;
+}
+.admMotorista .contentDeleteMotorista{
+display: flex;
+flex-direction: column;
+width: 500px;
+padding: 10px;
+gap: 10px;
+border-radius: 10px;
+color: #d8d8d8;
+background-color: white;
+}

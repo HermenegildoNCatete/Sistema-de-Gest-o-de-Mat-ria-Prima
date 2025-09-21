@@ -1,0 +1,14 @@
+
+
+.confirmar_venda{
+  display:flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  height: 100vh;
+  background-color: #a2a9c7;
+}
+
+.confirmar_venda span{
+  color: #000;
+}
